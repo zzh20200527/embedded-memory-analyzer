@@ -1,0 +1,7 @@
+.codex-plugin/
+.claude/
+last-summary.json
+.DS_Store
+*.swp
+*.swo
+*~
